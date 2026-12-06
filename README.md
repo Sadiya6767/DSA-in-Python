@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0076-minimum-window-substring) |
+| [0290-word-pattern](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0290-word-pattern) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0560-subarray-sum-equals-k) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0125-valid-palindrome) |
+| [0290-word-pattern](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0344-reverse-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0567-permutation-in-string) |
