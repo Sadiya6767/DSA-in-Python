@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0713-subarray-product-less-than-k) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0069-sqrtx) |
 | [0523-continuous-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Pigeonhole Principle
@@ -208,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0020-valid-parentheses) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
