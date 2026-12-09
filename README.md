@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0076-minimum-window-substring) |
+| [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0290-word-pattern) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0075-sort-colors) |
+| [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 ## Quicksort
 |  |
 | ------- |
@@ -111,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0713-subarray-product-less-than-k) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1004-max-consecutive-ones-iii) |
@@ -167,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Pigeonhole Principle
@@ -214,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0069-sqrtx) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
