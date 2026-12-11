@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0560-subarray-sum-equals-k) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0680-valid-palindrome-ii) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0076-minimum-window-substring) |
 | [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0290-word-pattern) |
+| [0349-intersection-of-two-arrays](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0560-subarray-sum-equals-k) |
@@ -75,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0349-intersection-of-two-arrays) |
 ## Quicksort
 |  |
 | ------- |
@@ -115,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0713-subarray-product-less-than-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0713-subarray-product-less-than-k) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1004-max-consecutive-ones-iii) |
