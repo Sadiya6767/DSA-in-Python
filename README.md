@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0560-subarray-sum-equals-k) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0713-subarray-product-less-than-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0349-intersection-of-two-arrays) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0628-maximum-product-of-three-numbers) |
 ## Quicksort
 |  |
 | ------- |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Pigeonhole Principle
 |  |
