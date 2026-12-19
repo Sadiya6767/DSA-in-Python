@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0125-valid-palindrome) |
+| [0148-sort-list](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0344-reverse-string) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0148-sort-list) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0918-maximum-sum-circular-subarray) |
 ## String
 |  |
@@ -223,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0021-merge-two-sorted-lists) |
+| [0148-sort-list](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0148-sort-list) |
 ## Recursion
 |  |
 | ------- |
@@ -243,4 +247,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
