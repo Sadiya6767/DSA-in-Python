@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1004-max-consecutive-ones-iii) |
+| [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0992-subarrays-with-k-different-integers) |
+| [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
 ## Sorting
 |  |
 | ------- |
@@ -89,14 +91,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0628-maximum-product-of-three-numbers) |
+| [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
 ## Quicksort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
 ## Greedy
 |  |
 | ------- |
@@ -251,4 +256,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0148-sort-list) |
+## Counting Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
