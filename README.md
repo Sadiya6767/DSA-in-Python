@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0628-maximum-product-of-three-numbers) |
 | [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
+| [1859-sorting-the-sentence](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1859-sorting-the-sentence) |
 ## Quicksort
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0075-sort-colors) |
 | [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
+| [1859-sorting-the-sentence](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1859-sorting-the-sentence) |
 ## Greedy
 |  |
 | ------- |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0680-valid-palindrome-ii) |
+| [1859-sorting-the-sentence](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1859-sorting-the-sentence) |
 ## Manacher
 |  |
 | ------- |
