@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1004-max-consecutive-ones-iii) |
+| [1051-height-checker](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0628-maximum-product-of-three-numbers) |
+| [1051-height-checker](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
 | [1859-sorting-the-sentence](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1859-sorting-the-sentence) |
 ## Quicksort
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sadiya6767/DSA-in-Python/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
 | [1859-sorting-the-sentence](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1859-sorting-the-sentence) |
 ## Greedy
@@ -262,5 +265,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [1051-height-checker](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Sadiya6767/DSA-in-Python/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
